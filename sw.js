@@ -1,8 +1,9 @@
 // Guarda o app no celular para abrir sem internet.
 // Ao publicar uma versão nova, mude o número abaixo.
-const VERSAO = 'calculadora-al-v8';
+const VERSAO = 'calculadora-al-v23';
 const ARQUIVOS = [
   './', 'index.html', 'styles.css', 'calc.js', 'app.js', 'manifest.webmanifest',
+  'simples/index.html', 'simples/simples.css', 'simples/simples.js', 'simples/logo-acqualive-branco.svg',
   'icones/icone.svg', 'icones/icone-192.png', 'icones/icone-512.png', 'icones/icone-maskable-512.png'
 ];
 

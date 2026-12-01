@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quanto você gasta com água? | Acqualive</title>
+  <meta name="description" content="Responda 3 perguntas e compare o gasto com galão ou garrafinha com o gasto de ter um filtro.">
+  <meta name="theme-color" content="#0a6fa3">
+  <link rel="icon" href="../icones/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="simples.css">
+</head>
+<body>
+  <header class="topo">
+    <img class="logo" src="logo-acqualive-branco.svg" alt="Acqualive">
+    <div>
+      <h1>Quanto custa a sua água?</h1>
+      <p id="subtopo">3 perguntas, 1 minuto</p>
+    </div>
+  </header>
+
+  <div class="progresso" aria-hidden="true"><i id="barraProgresso"></i></div>
+
+  <main>
+    <!-- PASSO 1 -->
+    <section class="passo" id="p1">
+      <label class="grande">Qual o seu nome?
+        <input id="nome" class="campo" type="text" autocomplete="given-name" maxlength="60" placeholder="Digite seu nome" required aria-describedby="erroNome">
+        <span class="erro" id="erroNome" hidden>Digite seu nome para continuar.</span>
+      </label>
+      <h2>Quantas pessoas moram na sua casa?</h2>
+      <div class="numeros" id="numPessoas" role="group" aria-label="Número de pessoas"></div>
+      <h3>Qual o peso de cada pessoa?</h3>
+      <div id="listaPessoas"></div>
+      <div class="dica-box" id="dicaConsumo"></div>
+      <small class="nota">Referência geral de 35 ml por kg por dia, só para ter uma ideia. Não é recomendação médica: em caso de dúvida, fale com seu médico ou nutricionista.</small>
+      <div class="acoes"><button type="button" class="btn" id="continuar1">Continuar</button></div>
+    </section>
+
+    <!-- PASSO 2 -->
+    <section class="passo" id="p2" hidden>
+      <h2>Que água vocês bebem hoje?</h2>
+      <div class="opcoes" id="opcoesFonte">
+        <button type="button" data-fonte="galao"><b>Galão</b><span>de 20 litros</span></button>
+        <button type="button" data-fonte="garrafa"><b>Garrafinha</b><span>água mineral</span></button>
+        <button type="button" data-fonte="poco"><b>Poço ou mina</b><span>da chácara ou do sítio</span></button>
+        <button type="button" data-fonte="rede"><b>Torneira</b><span>água da rede</span></button>
+      </div>
+      <div class="acoes"><button type="button" class="btn-sec" data-vai="p1">Voltar</button></div>
+    </section>
+
+    <!-- PASSO 3 -->
+    <section class="passo" id="p3" hidden>
+      <h2 id="tituloP3">Quanto vocês gastam?</h2>
+
+      <div id="blocoGalao">
+        <label class="grande">Galões por mês
+          <div class="stepper">
+            <button type="button" data-alvo="galoes" data-passo="-1" aria-label="Diminuir">−</button>
+            <input id="galoes" type="number" inputmode="decimal" min="0" step="any">
+            <button type="button" data-alvo="galoes" data-passo="1" aria-label="Aumentar">+</button>
+          </div>
+        </label>
+        <label class="grande">Preço de cada galão (R$)
+          <input id="precoGalao" class="campo" type="number" inputmode="decimal" min="0" step="any" value="12">
+        </label>
+        <small class="nota" id="notaGalao"></small>
+      </div>
+
+      <div id="blocoGarrafa" hidden>
+        <div class="seg" id="tamGarrafa" role="group" aria-label="Tamanho da garrafinha">
+          <button type="button" data-ml="500" aria-pressed="true">500 ml</button>
+          <button type="button" data-ml="1500" aria-pressed="false">1,5 L</button>
+        </div>
+        <label class="grande">Garrafinhas por dia (na casa toda)
+          <div class="stepper">
+            <button type="button" data-alvo="garrafas" data-passo="-1" aria-label="Diminuir">−</button>
+            <input id="garrafas" type="number" inputmode="decimal" min="0" step="any">
+            <button type="button" data-alvo="garrafas" data-passo="1" aria-label="Aumentar">+</button>
+          </div>
+        </label>
+        <label class="grande">Preço de cada garrafinha (R$)
+          <input id="precoGarrafa" class="campo" type="number" inputmode="decimal" min="0" step="any" value="3">
+        </label>
+        <small class="nota" id="notaGarrafa"></small>
+      </div>
+
+      <div id="blocoSemCompra" hidden>
+        <p class="texto" id="textoSemCompra"></p>
+      </div>
+
+      <div class="acoes">
+        <button type="button" class="btn-sec" data-vai="p2">Voltar</button>
+        <button type="button" class="btn" id="verResultado">Ver a conta</button>
+      </div>
+    </section>
+
+    <!-- RESULTADO -->
+    <section class="passo" id="p4" hidden aria-live="polite">
+      <h2 id="tituloP4">Sua conta</h2>
+      <p class="texto" id="resumoP4"></p>
+      <div id="cartoes"></div>
+      <div class="aviso" id="avisoP4" hidden></div>
+      <div class="cta">
+        <p><b>Quer saber o que tem na água da sua casa?</b><br>Teste grátis em 5 minutos: cloro, pH e degustação às cegas.</p>
+        <button type="button" class="btn-zap" id="btnZap">Tenho interesse em conhecer melhor</button>
+      </div>
+      <div class="acoes"><button type="button" class="btn-sec" id="refazer">Refazer</button></div>
+      <small class="nota" id="rodape"></small>
+    </section>
+  </main>
+
+  <script src="../calc.js"></script>
+  <script src="simples.js"></script>
+</body>
+</html>
