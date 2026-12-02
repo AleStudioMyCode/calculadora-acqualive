@@ -229,7 +229,8 @@
           '<li><strong>O solo da região:</strong> terrenos com ferro e outros minerais podem deixar gosto metálico, cor e manchas na água.</li>' +
           '<li><strong>Chuva forte e poço raso ou sem boa vedação:</strong> a enxurrada pode levar sujeira para dentro do poço ou da mina.</li>' +
           '<li><strong>Caixa d\'água e encanamento:</strong> a água pode piorar depois que sai do poço.</li></ul>' +
-          'Cada poço é diferente, e só medindo para saber como está o seu. É isso que o teste grátis começa a mostrar.' +
+          '<strong>O que o filtro Acqualive faz:</strong> o fabricante informa que ele retém ferrugem, metais pesados e as 16 bactérias patogênicas testadas.' +
+          '<br><br>Cada poço é diferente, e só medindo para saber como está o seu. É isso que o teste grátis começa a mostrar.' +
           '<button type="button" class="btn-zap" data-zap>Tenho interesse em conhecer melhor</button>' +
           '<small>Teste básico de cloro e pH, grátis e em 5 minutos. Não substitui análise de laboratório, que é a que mostra bactérias e metais. Se tem alguma dúvida de saúde, converse com seu médico.</small></div>';
       }
