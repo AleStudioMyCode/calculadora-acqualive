@@ -283,4 +283,9 @@
   $('subtopo').textContent = 'Evento na ' + LOCAL_EVENTO;
   desenharNumeros(); desenharPessoas(); atualizarConsumo();
   ir('p1');
+
+  // Funciona sem internet depois da primeira visita (mesmo service worker do app principal)
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register('/sw.js').catch(function () {});
+  }
 })();
