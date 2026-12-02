@@ -222,7 +222,16 @@
           '<small>Teste básico de cloro e pH, grátis e em 5 minutos. Não substitui análise de laboratório. Se tem alguma dúvida de saúde, converse com seu médico.</small></div>';
       } else {
         $('tituloP4').textContent = 'Sua água, em litros';
-        h += '<div class="veredito"><b>Poço e mina variam muito</b>O primeiro passo é medir a sua água. É isso que o teste grátis faz.</div>';
+        h += '<div class="veredito poco"><b>Água de poço e mina: ninguém controla o que chega nela</b>' +
+          'Aqui na região, vários fatores podem mudar a qualidade da água de uma chácara para outra:' +
+          '<ul><li><strong>Fossas e falta de rede de esgoto:</strong> nas chácaras o esgoto costuma ir para fossa, e uma fossa perto do poço pode afetar a água.</li>' +
+          '<li><strong>Lavouras e produtos aplicados no entorno:</strong> com a chuva, resíduos podem escorrer e infiltrar no solo até o lençol.</li>' +
+          '<li><strong>O solo da região:</strong> terrenos com ferro e outros minerais podem deixar gosto metálico, cor e manchas na água.</li>' +
+          '<li><strong>Chuva forte e poço raso ou sem boa vedação:</strong> a enxurrada pode levar sujeira para dentro do poço ou da mina.</li>' +
+          '<li><strong>Caixa d\'água e encanamento:</strong> a água pode piorar depois que sai do poço.</li></ul>' +
+          'Cada poço é diferente, e só medindo para saber como está o seu. É isso que o teste grátis começa a mostrar.' +
+          '<button type="button" class="btn-zap" data-zap>Tenho interesse em conhecer melhor</button>' +
+          '<small>Teste básico de cloro e pH, grátis e em 5 minutos. Não substitui análise de laboratório, que é a que mostra bactérias e metais. Se tem alguma dúvida de saúde, converse com seu médico.</small></div>';
       }
     }
 

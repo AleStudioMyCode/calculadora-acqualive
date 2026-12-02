@@ -106,3 +106,8 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--agua); outl
 
 .topo { flex-direction: column; align-items: flex-start; gap: 8px; }
 .topo .logo { height: 26px; width: auto; display: block; }
+.veredito.poco { background: #fff6e0; color: #5a3d00; border: 3px solid #e0a100; box-shadow: 0 6px 18px rgba(224, 161, 0, .22); }
+.veredito.poco b { font-size: 1.3rem; }
+.veredito.poco ul { margin: 10px 0; padding-left: 20px; font-size: .98rem; }
+.veredito.poco li { margin-bottom: 8px; }
+.veredito.poco .btn-zap { margin: 12px 0 6px; }
